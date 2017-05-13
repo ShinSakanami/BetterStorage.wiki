@@ -75,7 +75,7 @@ Here are the tags of every filters in Better Stockpile:
 * Steel Ingots: _stockpile_refined_ore steel ingot_
 
 **Equipment**
-* Tools: _stockpile_tool_
+* Talismans and Workbenches: _stockpile_tool_
 * Melee Weapons: _stockpile_weapon melee_weapon_
 * Ranged Weapons: _stockpile_weapon ranged_weapon_
 * Light Armor: _stockpile_equipment light_armor_
