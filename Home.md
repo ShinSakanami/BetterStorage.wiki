@@ -1,1 +1,3 @@
-Welcome to the BetterStockpiles wiki!
+Welcome to the Better Storage wiki!
+
+Updated to BS v1.0
