@@ -155,7 +155,9 @@ Here are the tags of every filter in Better Stockpile:
 
 # Vanilla Tags
 
-For reference, here are the tags of every filter in vanilla Stonehearth Alpha 22.5:
+For reference, here are the tags of every filter in vanilla Stonehearth Alpha 23:
+
+**Storage Containers**
 
 **Resources**
 * Wood: _stockpile_wood_
@@ -188,3 +190,61 @@ For reference, here are the tags of every filter in vanilla Stonehearth Alpha 22
 * Gold Chests: _stockpile_gold_money_
 * Trophies: _stockpile_trophy_
 
+**Input/Output Containers**
+
+**Resources**
+* Wood: _wood resource_
+* Stone: _stone resource_
+* Clay: _clay resource_
+
+**Ore**
+* Copper Ore: _copper ore resource_
+* Tin Ore: _tin ore resource_
+* Iron Ore: _iron ore resource_
+* Silver Ore: _silver ore resource_
+* Gold Ore: _gold ore resource_
+* Coal Ore: _coal ore resource_
+
+**Refined Metal**
+* Copper Ingot: _copper ingot resource_
+* Tin Ingot: _tin ingot resource_
+* Bronze Ingot: _bronze ingot resource_
+* Iron Ingot: _iron ingot resource_
+* Silver Ingot: _silved ingot resource_
+* Gold Ingot: _gold ingot resource_
+* Gold Flakes: _gold_flakes resource_
+
+**Animal Parts**
+* Fur Pelts: _resource animal_part pelt_
+* Wool: _resource animal_part wool_
+* Feathers: _resource animal_part feather_
+
+**Plants**
+* Brightbell Flower: _resource plant brightbell_
+* Frostsnap Flower: _resource plant frostsnap_
+* Cactus Flower: _resource plant cactus_flower_
+* Silkweed Bundle: _resource plant silkweed_
+
+**Cloth, etc.**
+* Thread: _resource refined_cloth thread_
+* Cloth: _resource refined_cloth cloth_
+* Leather: _resource refined_cloth leather_
+
+**Raw Foods**
+* Turnip: _raw_food turnip_
+* Carrot: _raw_food carrot_
+* Pumpkin: _raw_food pumpkin_
+* Corn: _raw_food corn_
+* Gourd: _raw_food gourd_
+* Prickly Pear: _raw_food pear_
+* Watermelon: _raw_food watermelon_
+* Berries: _raw_food berry_
+
+**Cooking**
+* Corn Meal: _cooking_ingredient corn_meal_
+* Flour: _cooking_ingredient flour_
+* Jerky: _cooking_ingredient jerky_
+* Mutton: _cooking_ingredient mutton_
+* Poyo Meat: _cooking_ingredient poyo_meat_
+* Egg: _cooking_ingredient egg_
+* Wheat: _cooking_ingredient wheat_
