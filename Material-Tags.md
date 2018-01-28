@@ -18,45 +18,72 @@ An item should have the following code in its JSON file to be picked up and sort
 
 This is also required in vanilla game!
 
-If you want your item compatible with vanilla game and Better Storage mod, use the material tags in the two lists below.
+If you want your item compatible with vanilla game and Better Storage mod, use the material tags in the lists below.
 
-# BetterStockpile Tags
+# Better Storage Tags
 
 Here are the tags of every filter in Better Stockpile:
 
 **Resources**
-* Wood: _stockpile_wood_
-* Stone: _stockpile_stone_
-* Clay: _stockpile_clay_
-* Ore: _stockpile_ore_
+* Wood: _stockpile_wood wood resource_
+* Stone: _stockpile_stone stone resource_
+* Clay: _stockpile_clay clay resource_
 
-**Plants**
-* Fibers: _stockpile_plant fiber_
-* Herbs: _stockpile_plant herb_
-* Saplings: _stockpile_plant tree_
-* Sprouts & Seeds: _stockpile_plant sprout_
+**Ore**
+* Copper Ore: _stockpile_ore copper_
+* Tin Ore: _stockpile_ore tin_
+* Iron Ore: _stockpile_ore iron_
+* Silver Ore: _stockpile_ore silver_
+* Gold Ore: _stockpile_ore gold_
+* Coal Ore: _stockpile_ore coal_
+
+**Refined Metal**
+* Copper Ingot: _stockpile_refined_ore copper ingot_
+* Tin Ingot: _stockpile_refined_ore tin ingot_
+* Bronze Ingot: _stockpile_refined_ore bronze ingot_
+* Iron Ingot: _stockpile_refined_ore iron ingot_
+* Steel Ingot: _stockpile_refined_ore steel ingot_
+* Silver Ingot: _stockpile_refined_ore silved ingot_
+* Gold Ingot: _stockpile_refined_ore gold ingot_
+* Bronze Gear: _stockpile_refined_ore bronze gear_
+* Iron Gear: _stockpile_refined_ore iron gear_
+* Gold Flakes: _stockpile_refined_ore gold_flakes_
 
 **Animal Parts**
-* Pelts: _stockpile_animal_part pelt_
-* Skins: _stockpile_animal_part skin_
-* Feathers: _stockpile_animal_part feather_
+* Fur Pelts: _stockpile_animal_part pelt_
 * Wool: _stockpile_animal_part wool_
+* Feathers: _stockpile_animal_part feather_
+* Skins: _stockpile_animal_part skin_
 * Bones: _stockpile_animal_part bone_
 
-**Construction**
-* Doors & Windows: _stockpile_portal_
-* Furniture: _stockpile_furniture_
-* Fences & Gates: _stockpile_defense crafted_
-* Decorations: _stockpile_decoration decoration_
-* Light Sources: _stockpile_decoration light_source_
-* Traps & Turrets: _stockpile_defense trap_
-* Food & Drink Sources: _stockpile_food_source_
+**Plants**
+* Brightbell Flower: _stockpile_plant brightbell_
+* Frostsnap Flower: _stockpile_plant frostsnap_
+* Cactus Flower: _stockpile_plant cactus_flower_
+* Silkweed Bundle: _stockpile_plant silkweed_
+* Saplings: _stockpile_plant tree_
 
-**Refined Craftables**
+**Cloth, etc.**
 * Thread: _stockpile_refined_weaver thread_
 * Cloth: _stockpile_refined_weaver cloth_
 * Leather: _stockpile_refined_weaver leather_
-* Components: _stockpile_refined_component_
+
+**Construction**
+* Doors: _stockpile_portal door_
+* Windows: _stockpile_portal window_
+* Fences: _stockpile_defense fence_
+* Gates: _stockpile_defense gate_
+* Traps & Turrets: _stockpile_defense gizmo_
+
+**Furniture**
+* Chairs: _stockpile_furniture chair_
+* Tables: _stockpile_furniture table_
+* Beds: _stockpile_furniture bed_
+* Decorative Furniture: _stockpile_furniture decorative_
+* Supply & Finished Work Containers: _stockpile_furniture containers_
+* Storage Containers: _stockpile_furniture crate_
+* Decorations: _stockpile_decoration decoration_
+* Light Sources: _stockpile_decoration light_source_
 
 **Equipment**
 * Talismans and Workbenches: _stockpile_tool_
@@ -64,38 +91,67 @@ Here are the tags of every filter in Better Stockpile:
 * Ranged Weapons: _stockpile_weapon ranged_weapon_
 * Light Armor: _stockpile_equipment light_armor_
 * Heavy Armor: _stockpile_equipment heavy_armor_
-* Outfits: _stockpile_equipment outfit_
+* Worker Outfits: _stockpile_equipment worker_outfit_
 
 **Consumables**
 * Healing Items: _stockpile_consumable healing_item_
-* Tonics: _stockpile_consumable tonic_
-* Medicine: _stockpile_consumable medicine_
+* Energy Tonic: _stockpile_consumable energy_tonic_
+* Stamina Tonic: _stockpile_consumable stamina_tonic_
+* Courage Tonic: _stockpile_consumable courage_tonic_
+* Strength Tonic: _stockpile_consumable strength_tonic_
+* Seeds: _stockpile_consumable seeds_
 
-**Food & Drink**
-* Raw Fruits & Vegetables: _stockpile_raw_food_
-* Raw Meat: _stockpile_cooking_ingredient meat_
-* Cooked Veggie Foods: _stockpile_prepared_food vegetarian_
-* Cooked Meat Foods: _stockpile_prepared_food meat_
-* Drinks: _stockpile_drink_
-* Rotten Foods: _stockpile_rotten_food_
+**Raw Veggie**
+* Turnip: _stockpile_raw_food turnip_
+* Carrot: _stockpile_raw_food carrot_
+* Pumpkin: _stockpile_raw_food pumpkin_
+* Corn: _stockpile_raw_food corn_
+* Gourd: _stockpile_raw_food gourd_
+* Prickly Pear: _stockpile_raw_food pear_
+* Watermelon: _stockpile_raw_food watermelon_
+* Berries: _stockpile_raw_food berry_
+
+**Raw Meat**
+* Jerky: _stockpile_cooking_ingredient jerky_
+* Mutton: _stockpile_cooking_ingredient mutton_
+* Poyo Meat: _stockpile_cooking_ingredient poyo_meat_
+
+**Prepared Veggie**
+* Veggie Stew & Tagine: _stockpile_prepared_food stew vegetarian_
+* Fried Eggs: _stockpile_prepared_food fried_eggs_
+* Bread: _stockpile_prepared_food bread_
+
+**Prepared Meat**
+* Meat Stew & Tagine: _stockpile_prepared_food stew meat_
+* Omelette: _stockpile_prepared_food omelette_
+* Roast Mutton: _stockpile_prepared_food roast_mutton_
+* Roast Poyo: _stockpile_prepared_food roast_poyo_
+* Poyo Pot Pie: _stockpile_prepared_food poyo_pot_pie_
 
 **Ingredients**
-* Raw Ingredients: _stockpile_cooking_ingredient raw_ingredient_
-* Refined Ingredients: _stockpile_cooking_ingredient refined_ingredient_
+* Corn Meal: _stockpile_cooking_ingredient corn_meal_
+* Flour: _stockpile_cooking_ingredient flour_
+* Egg: _stockpile_cooking_ingredient egg_
 * Wheat: _stockpile_cooking_ingredient wheat_
 
 **Animal Feed**
-* Kibble: _stockpile_prepared_food kibble_
 * Poyo Feed: _stockpile_cooking_ingredient animal_feed poyo_feed_bag_
 * Rabbit Feed: _stockpile_cooking_ingredient animal_feed rabbit_feed_
 * Sheep Feed: _stockpile_cooking_ingredient animal_feed sheep_feed_
-* Pig Feed (Stonehearth Cafe/Frostfeast): _stockpile_cooking_ingredient animal_feed pig_feed_
-* Yak Feed (Stonehearth Cafe): _stockpile_cooking_ingredient animal_feed yak_feed_
+
+**Items Piles**
+* Wood Pile: _stockpile_wood wood resource_pile_
+* Stone Pile: _stockpile_stone stone resource_pile_
+* Clay Pile: _stockpile_clay clay resource_pile_
+* Wheat Pile: _stockpile_cooking_ingredient wheat_pile_
 
 **Wealth**
 * Gold Chests: _stockpile_gold_money_
 * Trophies: _stockpile_trophy_
 * Quest Items: _stockpile_quest_items_
+
+**Garbage**
+* Rotten Foods: _stockpile_rotten_food_
 
 # Vanilla Tags
 
