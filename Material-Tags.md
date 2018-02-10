@@ -140,9 +140,9 @@ Here are the tags of every filter in Better Stockpile:
 * Sheep Feed: _stockpile_cooking_ingredient animal_feed sheep_feed_
 
 **Items Piles**
-* Wood Pile: _stockpile_wood wood resource_pile_
-* Stone Pile: _stockpile_stone stone resource_pile_
-* Clay Pile: _stockpile_clay clay resource_pile_
+* Wood Pile: _stockpile_wood resource_pile_
+* Stone Pile: _stockpile_stone resource_pile_
+* Clay Pile: _stockpile_clay resource_pile_
 * Wheat Pile: _stockpile_cooking_ingredient wheat_pile_
 
 **Wealth**
