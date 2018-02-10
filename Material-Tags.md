@@ -91,7 +91,7 @@ Here are the tags of every filter in Better Stockpile:
 * Ranged Weapons: _stockpile_weapon ranged_weapon_
 * Light Armor: _stockpile_equipment light_armor_
 * Heavy Armor: _stockpile_equipment heavy_armor_
-* Worker Outfits: _stockpile_equipment worker_outfit_
+* Worker Outfits: _stockpile_equipment cloth_
 
 **Consumables**
 * Healing Items: _stockpile_consumable healing_item_
