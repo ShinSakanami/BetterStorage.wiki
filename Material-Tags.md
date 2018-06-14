@@ -24,6 +24,8 @@ If you want your item compatible with vanilla game and Better Storage mod, use t
 
 Here are the tags of every filter in BS:
 
+## Storage Containers
+
 **Resources**
 * Wood: _stockpile_wood wood resource_
 * Stone: _stockpile_stone stone resource_
@@ -120,11 +122,85 @@ Here are the tags of every filter in BS:
 **Garbage**
 * Rotten Foods: _stockpile_rotten_food_
 
+## Input/Output Containers
+
+**Resources**
+* Wood: _stockpile_wood wood resource_
+* Stone: _stockpile_stone stone resource_
+* Clay: _stockpile_clay clay resource_
+* Clay Bricks: _stockpile_clay clay_brick resource_
+
+**Ore**
+* Copper Ore: _stockpile_ore copper_
+* Tin Ore: _stockpile_ore tin_
+* Iron Ore: _stockpile_ore iron_
+* Silver Ore: _stockpile_ore silver_
+* Gold Ore: _stockpile_ore gold_
+* Coal Ore: _stockpile_ore coal_
+
+**Ingots**
+* Copper Ingot: _stockpile_refined_ore copper ingot_
+* Tin Ingot: _stockpile_refined_ore tin ingot_
+* Bronze Ingot: _stockpile_refined_ore bronze ingot_
+* Iron Ingot: _stockpile_refined_ore iron ingot_
+* Steel Ingot: _stockpile_refined_ore steel ingot_
+* Silver Ingot: _stockpile_refined_ore silver ingot_
+* Gold Ingot: _stockpile_refined_ore gold ingot_
+
+**Animal Parts**
+* Pelts & Skins: _stockpile_animal_part pelt_
+* Wool: _stockpile_animal_part wool_
+* Feathers: _stockpile_animal_part feather_
+
+**Plants**
+* Brightbell Flower: _stockpile_plant brightbell_
+* Frostsnap Flower: _stockpile_plant frostsnap_
+* Cactus Flower: _stockpile_plant cactus_flower_
+* Fibers: _stockpile_plant fiber_
+
+**Refined Goods**
+* Thread: _stockpile_refined_weaver thread_
+* Cloth: _stockpile_refined_weaver cloth_
+* Leather: _stockpile_refined_weaver leather_
+* Bronze Gear: _stockpile_refined_ore bronze gear_
+* Iron Gear: _stockpile_refined_ore iron gear_
+* Gold Flakes: _stockpile_refined_ore gold_flakes_
+
+**Raw Vegetarian Foods**
+* Turnip: _stockpile_raw_food turnip_
+* Carrot: _stockpile_raw_food carrot_
+* Pumpkin: _stockpile_raw_food pumpkin_
+* Corn: _stockpile_raw_food corn_
+* Gourd: _stockpile_raw_food gourd_
+* Prickly Pear: _stockpile_raw_food pear_
+* Watermelon: _stockpile_raw_food watermelon_
+* Berries: _stockpile_raw_food berry_
+
+**Raw Meat Foods**
+* Bug Meat: _stockpile_cooking_ingredient bug_meat_
+* Jerky: _stockpile_cooking_ingredient jerky_
+* Poyo Meat: _stockpile_cooking_ingredient poyo_meat_
+* Mutton Meat: _stockpile_cooking_ingredient mutton_
+* Pork Meat: _stockpile_cooking_ingredient pork_
+* Poultry Meat: _stockpile_cooking_ingredient poultry_large_
+* Sausage: _stockpile_cooking_ingredient sausage_
+* Venison: _stockpile_cooking_ingredient venison_
+* Varanus Meat: _stockpile_cooking_ingredient varanus_meat_
+
+**Cooking Ingredients**
+* Corn Meal: _stockpile_cooking_ingredient corn_meal_
+* Flour: _stockpile_cooking_ingredient flour_
+* Sugar: _stockpile_cooking_ingredient grain_sugar_
+* Sugarbell Basket: _stockpile_cooking_ingredient sugar_
+* Egg: _stockpile_cooking_ingredient egg_
+* Large Egg: _stockpile_cooking_ingredient egg_large_
+* Wheat: _stockpile_cooking_ingredient wheat_
+
 # Vanilla Tags
 
 For reference, here are the tags of every filter in vanilla Stonehearth Alpha 23:
 
-**Storage Containers**
+## Storage Containers
 
 **Resources**
 * Wood: _stockpile_wood_
@@ -157,7 +233,7 @@ For reference, here are the tags of every filter in vanilla Stonehearth Alpha 23
 * Gold Chests: _stockpile_gold_money_
 * Trophies: _stockpile_trophy_
 
-**Input/Output Containers**
+## Input/Output Containers
 
 **Resources**
 * Wood: _wood resource_
@@ -207,7 +283,7 @@ For reference, here are the tags of every filter in vanilla Stonehearth Alpha 23
 * Watermelon: _raw_food watermelon_
 * Berries: _raw_food berry_
 
-**Cooking**
+**Cooking Ingredients**
 * Corn Meal: _cooking_ingredient corn_meal_
 * Flour: _cooking_ingredient flour_
 * Jerky: _cooking_ingredient jerky_
