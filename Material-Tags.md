@@ -198,7 +198,7 @@ Here are the tags of every filter in BS:
 
 # Vanilla Tags
 
-For reference, here are the tags of every filter in vanilla Stonehearth Alpha 23:
+For reference, here are the tags of every filter in vanilla Stonehearth Alpha 24+:
 
 ## Storage Containers
 
