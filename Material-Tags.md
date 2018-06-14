@@ -253,12 +253,13 @@ For reference, here are the tags of every filter in vanilla Stonehearth Alpha 23
 * Tin Ingot: _tin ingot resource_
 * Bronze Ingot: _bronze ingot resource_
 * Iron Ingot: _iron ingot resource_
-* Silver Ingot: _silved ingot resource_
+* Steel Ingot: _steel ingot resource_
+* Silver Ingot: _silver ingot resource_
 * Gold Ingot: _gold ingot resource_
 * Gold Flakes: _gold_flakes resource_
 
 **Animal Parts**
-* Fur Pelts: _resource animal_part pelt_
+* Pelts & Skins: _resource animal_part pelt_
 * Wool: _resource animal_part wool_
 * Feathers: _resource animal_part feather_
 
