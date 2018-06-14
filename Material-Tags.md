@@ -22,51 +22,34 @@ If you want your item compatible with vanilla game and Better Storage mod, use t
 
 # Better Storage Tags
 
-Here are the tags of every filter in Better Stockpile:
+Here are the tags of every filter in BS:
 
 **Resources**
 * Wood: _stockpile_wood wood resource_
 * Stone: _stockpile_stone stone resource_
 * Clay: _stockpile_clay clay resource_
-
-**Ore**
-* Copper Ore: _stockpile_ore copper_
-* Tin Ore: _stockpile_ore tin_
-* Iron Ore: _stockpile_ore iron_
-* Silver Ore: _stockpile_ore silver_
-* Gold Ore: _stockpile_ore gold_
-* Coal Ore: _stockpile_ore coal_
-
-**Refined Metal**
-* Copper Ingot: _stockpile_refined_ore copper ingot_
-* Tin Ingot: _stockpile_refined_ore tin ingot_
-* Bronze Ingot: _stockpile_refined_ore bronze ingot_
-* Iron Ingot: _stockpile_refined_ore iron ingot_
-* Steel Ingot: _stockpile_refined_ore steel ingot_
-* Silver Ingot: _stockpile_refined_ore silved ingot_
-* Gold Ingot: _stockpile_refined_ore gold ingot_
-* Bronze Gear: _stockpile_refined_ore bronze gear_
-* Iron Gear: _stockpile_refined_ore iron gear_
-* Gold Flakes: _stockpile_refined_ore gold_flakes_
+* Clay Bricks: _stockpile_clay clay_brick resource_
+* Ore: -stockpile_ore_
 
 **Animal Parts**
-* Fur Pelts: _stockpile_animal_part pelt_
+* Pelts & Skins: _stockpile_animal_part pelt_
 * Wool: _stockpile_animal_part wool_
 * Feathers: _stockpile_animal_part feather_
-* Skins: _stockpile_animal_part skin_
 * Bones: _stockpile_animal_part bone_
 
 **Plants**
-* Brightbell Flower: _stockpile_plant brightbell_
-* Frostsnap Flower: _stockpile_plant frostsnap_
-* Cactus Flower: _stockpile_plant cactus_flower_
-* Silkweed Bundle: _stockpile_plant silkweed_
-* Saplings: _stockpile_plant tree_
+* Herbs: _stockpile_plant herb_
+* Fibers: _stockpile_plant fiber_
+* Uprooted Trees and Plants: _stockpile_plant uproot_
+* Seeds: _stockpile_plant seed_
 
-**Cloth, etc.**
+**Refined Goods**
 * Thread: _stockpile_refined_weaver thread_
 * Cloth: _stockpile_refined_weaver cloth_
 * Leather: _stockpile_refined_weaver leather_
+* Ingots: _stockpile_refined_ore ingot_
+* Gears: _stockpile_refined_ore gear_
+* Gold Flakes: _stockpile_refined_ore gold_flakes_
 
 **Construction**
 * Doors: _stockpile_portal door_
@@ -76,6 +59,7 @@ Here are the tags of every filter in Better Stockpile:
 * Traps & Turrets: _stockpile_defense gizmo_
 
 **Furniture**
+* Workbenches: _stockpile_furniture workbench_
 * Chairs: _stockpile_furniture chair_
 * Tables: _stockpile_furniture table_
 * Beds: _stockpile_furniture bed_
@@ -83,15 +67,14 @@ Here are the tags of every filter in Better Stockpile:
 * Supply & Finished Work Containers: _stockpile_furniture containers_
 * Storage Containers: _stockpile_furniture crate_
 * Decorations: _stockpile_decoration decoration_
-* Light Sources: _stockpile_decoration light_source_
 
 **Equipment**
-* Talismans and Workbenches: _stockpile_tool_
+* Talismans: _stockpile_tool_
 * Melee Weapons: _stockpile_weapon melee_weapon_
 * Ranged Weapons: _stockpile_weapon ranged_weapon_
 * Light Armor: _stockpile_equipment light_armor_
 * Heavy Armor: _stockpile_equipment heavy_armor_
-* Worker Outfits: _stockpile_equipment cloth_
+* Outfits: _stockpile_equipment worker_outfit_
 
 **Consumables**
 * Healing Items: _stockpile_consumable healing_item_
@@ -99,39 +82,23 @@ Here are the tags of every filter in Better Stockpile:
 * Stamina Tonic: _stockpile_consumable stamina_tonic_
 * Courage Tonic: _stockpile_consumable courage_tonic_
 * Strength Tonic: _stockpile_consumable strength_tonic_
-* Seeds: _stockpile_consumable seeds_
+* Farm Seeds: _stockpile_consumable seeds_
 
-**Raw Veggie**
-* Turnip: _stockpile_raw_food turnip_
-* Carrot: _stockpile_raw_food carrot_
-* Pumpkin: _stockpile_raw_food pumpkin_
-* Corn: _stockpile_raw_food corn_
-* Gourd: _stockpile_raw_food gourd_
-* Prickly Pear: _stockpile_raw_food pear_
-* Watermelon: _stockpile_raw_food watermelon_
-* Berries: _stockpile_raw_food berry_
+**Raw Food**
+* Raw Vegetarian Food: _stockpile_raw_food vegetarian_
+* Raw Meat Food: _stockpile_cooking_ingredient meat_
 
-**Raw Meat**
-* Jerky: _stockpile_cooking_ingredient jerky_
-* Mutton: _stockpile_cooking_ingredient mutton_
-* Poyo Meat: _stockpile_cooking_ingredient poyo_meat_
+**Prepared Food**
+* Prepared Vegetarian Food: _stockpile_prepared_food vegetarian_
+* Prepared Meat Food: _stockpile_prepared_food meat_
 
-**Prepared Veggie**
-* Veggie Stew & Tagine: _stockpile_prepared_food stew vegetarian_
-* Fried Eggs: _stockpile_prepared_food fried_eggs_
-* Bread: _stockpile_prepared_food bread_
-
-**Prepared Meat**
-* Meat Stew & Tagine: _stockpile_prepared_food stew meat_
-* Omelette: _stockpile_prepared_food omelette_
-* Roast Mutton: _stockpile_prepared_food roast_mutton_
-* Roast Poyo: _stockpile_prepared_food roast_poyo_
-* Poyo Pot Pie: _stockpile_prepared_food poyo_pot_pie_
-
-**Ingredients**
+**Cooking Ingredients**
 * Corn Meal: _stockpile_cooking_ingredient corn_meal_
 * Flour: _stockpile_cooking_ingredient flour_
+* Sugar: _stockpile_cooking_ingredient grain_sugar_
+* Sugarbell Basket: _stockpile_cooking_ingredient sugar_
 * Egg: _stockpile_cooking_ingredient egg_
+* Large Egg: _stockpile_cooking_ingredient egg_large_
 * Wheat: _stockpile_cooking_ingredient wheat_
 
 **Animal Feed**
@@ -148,7 +115,7 @@ Here are the tags of every filter in Better Stockpile:
 **Wealth**
 * Gold Chests: _stockpile_gold_money_
 * Trophies: _stockpile_trophy_
-* Quest Items: _stockpile_quest_items_
+* Quest Items: _quest_items_
 
 **Garbage**
 * Rotten Foods: _stockpile_rotten_food_
